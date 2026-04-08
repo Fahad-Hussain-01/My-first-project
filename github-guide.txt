@@ -1,0 +1,22 @@
+📝 GitHub Kya Hai? (A Simple Guide)
+1. GitHub ka Matlab
+GitHub ek Cloud-based platform hai. Jaise tum apne photos Google Drive ya iCloud par rakhte ho, waise hi programmers aur students apna coding ka kaam yahan rakhte hain. Ise "Social Network for Coders" bhi kaha jata hai.
+2. Repository (Repo) Kya Hoti Hai?
+Repository ka simple matlab hai ek "Digital Project Folder".
+Isme tumhare project ki saari files, photos, aur documents ek jagah rehte hain.
+Jaise tumne abhi My-first-project banaya, wo tumhari pehli Repo hai.
+3. README File Kya Hai?
+Ye tumhare folder ki "Instruction Manual" hai.
+Jab bhi koi tumhari Repo dekhta hai, toh sabse pehle use README file dikhti hai.
+Isme likha hota hai ki ye project kis baare mein hai aur ise kaise use karna hai.
+4. Commits Kya Hote Hain?
+GitHub mein "Save" karne ko "Commit" kehte hain.
+Jab bhi tum kisi file mein badlav karte ho aur use save karte ho, toh use ek "Commit" mana jata hai.
+Isse ye record rehta hai ki kisne, kab, aur kya change kiya.
+5. Open Source aur Collaboration
+Public Repo: Duniya mein koi bhi tumhara kaam dekh sakta hai aur usse sikh sakta hai.
+Collaboration: Duniya bhar ke log milkar ek hi project par kaam kar sakte hain. Jaise bade-bade software (Android, Linux) aise hi bante hain.
+6. B.Com Student ke liye Fayde
+Portfolio: Tum dikha sakte ho ki tumne technology ko samjha hai.
+Notes Management: Apne assignments aur notes yahan safe rakh sakte ho.
+Student Pack: GitHub Student Pack se tum Canva, Namecheap, aur Microsoft Azure jaise tools free mein use kar sakte ho.
